@@ -2,7 +2,7 @@
 title: "Green Deposit Certificate – Credo Bank"
 bank: credo
 topic: green_deposit_certificate
-source_url: [https://credobank.ge/en/products/green-deposit-certificate](https://credobank.ge/en/products/green-deposit-certificate)
+source_url: https://credobank.ge/en/products/green-deposit-certificate
 collected_date: 2026-10-27
 language: en
 ---

@@ -2,7 +2,7 @@
 title: "Kids Deposit – Credo Bank"
 bank: credo
 topic: kids_deposit
-source_url: [https://credobank.ge/en/products/kids-deposit](https://credobank.ge/en/products/kids-deposit)
+source_url: https://credobank.ge/en/products/kids-deposit
 collected_date: 2026-10-27
 language: en
 ---

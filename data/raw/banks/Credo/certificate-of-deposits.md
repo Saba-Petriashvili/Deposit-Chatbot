@@ -2,7 +2,7 @@
 title: "Certificate of Deposit – Credo Bank"
 bank: credo
 topic: certificate_of_deposit
-source_url: [https://credobank.ge/en/products/certificate-of-deposit](https://credobank.ge/en/products/certificate-of-deposit)
+source_url: https://credobank.ge/en/products/certificate-of-deposit
 collected_date: 2026-10-27
 language: en
 ---

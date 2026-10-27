@@ -2,7 +2,7 @@
 title: "Saving Deposit – Credo Bank"
 bank: credo
 topic: saving_deposit
-source_url: [https://credobank.ge/en/products/saving-deposit](https://credobank.ge/en/products/saving-deposit)
+source_url: https://credobank.ge/en/products/saving-deposit
 collected_date: 2026-10-27
 language: en
 ---

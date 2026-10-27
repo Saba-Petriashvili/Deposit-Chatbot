@@ -2,7 +2,7 @@
 title: "My Goal Deposit – TBC Bank"
 bank: tbc
 topic: my_goal_deposit
-source_url: [https://tbcbank.ge/en/deposits/my-goal-deposit](https://tbcbank.ge/en/deposits/my-goal-deposit)
+source_url: https://tbcbank.ge/en/deposits/my-goal-deposit
 collected_date: 2026-10-27
 language: en
 ---
