@@ -1,5 +1,5 @@
 ---
-title: Term Deposit – Credo Bank
+title: "Term Deposit – Credo Bank"
 bank: credo
 topic: term_deposit
 source_url: https://credobank.ge/en/products/term-deposit-pro

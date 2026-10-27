@@ -1,5 +1,5 @@
 ---
-title: Prime Deposit – TBC Bank
+title: "Prime Deposit – TBC Bank"
 bank: tbc
 topic: indexed_call_deposit
 source_url: https://tbcbank.ge/en/deposits/prime-deposit

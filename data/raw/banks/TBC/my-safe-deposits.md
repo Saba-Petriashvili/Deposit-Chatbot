@@ -1,5 +1,5 @@
 ---
-title: My Safe Deposit – TBC Bank
+title: "My Safe Deposit – TBC Bank"
 bank: tbc
 topic: demand_deposit
 source_url: https://tbcbank.ge/en/deposits/my-safe-deposit

@@ -1,5 +1,5 @@
 ---
-title: Term Deposit – TBC Bank
+title: "Term Deposit – TBC Bank"
 bank: tbc
 topic: term_deposit
 source_url: https://tbcbank.ge/en/deposits/term-deposit

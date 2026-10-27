@@ -1,5 +1,5 @@
 ---
-title: Certificate of Deposit – TBC Bank
+title: "Certificate of Deposit – TBC Bank"
 bank: tbc
 topic: certificate_of_deposit
 source_url: https://tbcbank.ge/en/deposits/certificate-of-deposit

@@ -1,5 +1,5 @@
 ---
-title: Certificate of Deposit – Credo Bank
+title: "Certificate of Deposit – Credo Bank"
 bank: credo
 topic: certificate_of_deposit
 source_url: [https://credobank.ge/en/products/certificate-of-deposit](https://credobank.ge/en/products/certificate-of-deposit)

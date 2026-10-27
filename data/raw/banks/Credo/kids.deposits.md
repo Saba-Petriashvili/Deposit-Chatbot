@@ -1,5 +1,5 @@
 ---
-title: Kids Deposit – Credo Bank
+title: "Kids Deposit – Credo Bank"
 bank: credo
 topic: kids_deposit
 source_url: [https://credobank.ge/en/products/kids-deposit](https://credobank.ge/en/products/kids-deposit)

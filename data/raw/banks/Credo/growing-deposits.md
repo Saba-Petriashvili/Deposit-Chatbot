@@ -1,5 +1,5 @@
 ---
-title: Growing Deposit – Credo Bank
+title: "Growing Deposit – Credo Bank"
 bank: credo
 topic: growing_deposit
 source_url: https://credobank.ge/en/products/growing-deposit

@@ -1,5 +1,5 @@
 ---
-title: My Goal Deposit – TBC Bank
+title: "My Goal Deposit – TBC Bank"
 bank: tbc
 topic: my_goal_deposit
 source_url: [https://tbcbank.ge/en/deposits/my-goal-deposit](https://tbcbank.ge/en/deposits/my-goal-deposit)

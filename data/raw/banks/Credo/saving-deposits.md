@@ -1,5 +1,5 @@
 ---
-title: Saving Deposit – Credo Bank
+title: "Saving Deposit – Credo Bank"
 bank: credo
 topic: saving_deposit
 source_url: [https://credobank.ge/en/products/saving-deposit](https://credobank.ge/en/products/saving-deposit)
