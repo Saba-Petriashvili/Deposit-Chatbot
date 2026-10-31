@@ -1,4 +1,37 @@
-.venv/
+# ============================================================
+# .gitignore: files Git should never track
+# ============================================================
+# Each line is a pattern. A line ending in "/" means a folder.
+# "*" means "any characters", so "*.pyc" matches every .pyc file.
+# Lines starting with "#" are comments.
+
+# --- Secrets (most important) ---
+# .env holds the LLM API key. It must never be pushed to GitHub.
 .env
+
+# --- Python virtual environment ---
+# Thousands of installed library files, specific to this computer.
+# Anyone can recreate it with: pip install -r requirements.txt
+venv/
+.venv/
+
+# --- Files Python and Jupyter create automatically ---
+# Compiled bytecode Python makes to start faster next time.
 __pycache__/
+*.pyc
+# Autosave copies Jupyter keeps next to each notebook.
 .ipynb_checkpoints/
+
+
+# --- Generated data ---
+# chunks.jsonl and embeddings.npy are rebuilt by notebooks 01 and 02
+# from the Markdown files in data/raw/, so they don't need tracking.
+data/processed/
+
+# --- No longer used (ChromaDB was replaced by NumPy search) ---
+chroma_db/
+
+# --- Editor and operating system clutter ---
+.vscode/
+Thumbs.db
+desktop.ini
