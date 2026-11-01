@@ -146,7 +146,3 @@ Interest already paid is deducted from the principal if the deposit is terminate
 - Official product page: https://tbcbank.ge/en/deposits/term-deposit
 - National Bank of Georgia effective deposit rates: https://nbg.gov.ge/en/effective-interest-rates-for-deposits
 
-## Collection Metadata
-
-- Collected date: 2026-10-27
-- Rates should be verified against the bank's live rate table before publication.

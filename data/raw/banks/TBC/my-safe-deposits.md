@@ -115,9 +115,3 @@ Fees can change, so confirm the current tariff before publication. Do not assume
 - Official TBC Bank product page: https://tbcbank.ge/en/deposits/my-safe-deposit
 - TBC Bank — My Safe Deposit agreement: https://assets.eu.ctfassets.net/psnuheg7hu1m/8aKle6boUYq4IpQZ8Pf5u/914a26e13afca8a5410c582a3bccd106/My_Safe_Deposit.pdf
 - National Bank of Georgia — Effective interest rates on deposits: https://nbg.gov.ge/en/effective-interest-rates-for-deposits
-
-## Collection Metadata
-
-- Collected date: 2026-10-27
-- Interest rates: To be entered from TBC Bank's current rate table.
-- Currency availability and withdrawal fees: Verify against the current personal banking tariff.

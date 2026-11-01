@@ -159,9 +159,3 @@ These conditions mean that the deposit's unlimited term should not be interprete
 - Federal Reserve Bank of St. Louis — Federal Funds Target Range lower limit: https://fred.stlouisfed.org/series/DFEDTARL
 - Deposit Insurance Agency of Georgia: https://www.diagency.ge/
 
-## Collection Metadata
-
-- Collected date: 2026-10-27
-- Interest rate formula: Verified from the official product page and agreement.
-- Current reference index values: To be entered from the official index sources.
-- Effective interest rate: Confirm from the bank's current personalized agreement, as the effective rate depends on the balance pattern and applicable conditions.

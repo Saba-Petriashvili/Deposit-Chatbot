@@ -118,8 +118,3 @@ The transfer must be registered with the bank in accordance with its certificate
 - Standard (coupon) certificate agreement: https://assets.eu.ctfassets.net/psnuheg7hu1m/48BUOh2QImu8hMEqZ5iEPW/4efae09d934f724220689369d25dc55d/Coupon_CD.pdf
 - National Bank of Georgia effective deposit rates: https://nbg.gov.ge/en/effective-interest-rates-for-deposits
 
-## Collection Metadata
-
-- Collected date: 2026-10-27
-- Interest rates: To be entered from TBC Bank's current rate table.
-- Terms and fees should be verified against the current certificate agreement before publication.
